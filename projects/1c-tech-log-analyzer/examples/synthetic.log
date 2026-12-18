@@ -1,0 +1,5 @@
+12:40.123456-12,TLOCK,level=3,SessionID=104,Context='Document.Posting',Locks='Data: Document.Orders',process=rphost
+12:40.223456-30,TDEADLOCK,level=1,SessionID=105,Context='Document.Posting, Retry',Locks='Deadlock on resource A'
+12:41.123456-5,TTIMEOUT,level=2,SessionID=104,Context='Document.Orders',Locks='Waited on resource B'
+12:42.123456-1,CALL,level=4,SessionID=106,Context='Unrelated API call'
+12:43.123456-10,TLOCK,level=3,SessionID=104,Context='Document.Posting',Locks='Resource C'
