@@ -1,4 +1,4 @@
-# Igor Biryukov
+# Igor Biriukov
 
 **Enterprise Applications · Technical Leadership · Systems Integration**
 
