@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "1c-tech-log-analyzer"
+version = "0.1.0"
+description = "CLI diagnostic summary for 1C:Enterprise technological logs"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Igor Biryukov"}]
+license = {text = "MIT"}
+keywords = ["1c", "enterprise", "technological-log", "deadlock", "performance"]
+
+[project.scripts]
+techlog-analyzer = "techlog_analyzer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
