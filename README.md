@@ -18,6 +18,10 @@ My focus is on building reliable solutions for complex business processes, impro
 
 Enterprise AI integration (LLMs, RAG, evaluation and security), Python services, software architecture, and engineering management.
 
+### Open-source projects
+
+- **[1C Tech Log Analyzer](https://github.com/ibrkoff/ibrkoff/tree/main/projects/1c-tech-log-analyzer)** — experimental Python CLI for triaging 1C:Enterprise technological log events (TLOCK, TDEADLOCK, TTIMEOUT), with synthetic samples and automated unit tests.
+
 ### Selected work
 
 I work mainly on enterprise systems, so much of my professional development is not publicly available. This profile will feature **independent projects and technical notes** based on reusable patterns and synthetic examples—not employer or vendor source code.
