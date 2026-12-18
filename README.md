@@ -24,4 +24,5 @@ I work mainly on enterprise systems, so much of my professional development is n
 
 ### Get in touch
 
-You can reach me through [GitHub](https://github.com/ibrkoff).
+- Telegram: [@moy_adres](https://t.me/moy_adres)
+- GitHub: [@ibrkoff](https://github.com/ibrkoff)
